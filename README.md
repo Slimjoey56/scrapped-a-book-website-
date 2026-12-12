@@ -1,60 +1,28 @@
-# Book Price Web Scraping and Exploratory Analysis
+# Book Store Scraper: Single-Page Prototype
 
-This project uses Python to collect book listings from [Books to Scrape](https://books.toscrape.com/), prepare the extracted information, and explore pricing and rating patterns.
+**A quick prototype that scrapes the first page of books.toscrape.com, cleans the prices and ratings, and charts the results. It was the starting point for a larger scraper.**
 
-## Project Overview
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4B8BBE) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
 
-Web pages are designed for readers, not for analysis. This notebook demonstrates how to turn HTML content into structured data that can be inspected, cleaned, visualised, and exported.
+## What it does
 
-## Workflow
+- Requests the catalogue's front page and parses the 20 book cards with BeautifulSoup
+- Strips currency characters from prices and maps star-rating text (`"Three"`) to numbers
+- Plots the price distribution, the average price by rating and stock availability
+- Saves `books_data.csv`
 
-1. Retrieve HTML pages using Requests.
-2. Parse book listings with BeautifulSoup.
-3. Extract available book attributes.
-4. Clean text and convert values into analysable formats.
-5. Explore price and rating distributions.
-6. Visualise the results and save a CSV dataset.
+## The full version
 
-## Tools
+This prototype grew into **[Books to Scrape](https://github.com/Slimjoey56/Completed-Codveda-Task-1---Web-Scraping)**, which scrapes all 50 pages (1,000 books), adds a cleaning step and an exploratory analysis, and has a tested command-line pipeline.
 
-- Python
-- Requests
-- BeautifulSoup
-- Pandas
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
-
-## Repository Contents
-
-```text
-.
-├── main.ipynb
-├── books_data.csv
-├── requirements.txt
-└── README.md
-```
-
-## Run the Analysis
-
-Install the listed dependencies and open the notebook:
+## Run it
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook
+jupyter notebook main.ipynb
 ```
-
-Execute `main.ipynb` from top to bottom. The website's HTML may change over time, so extraction logic may require maintenance.
-
-## Interpretation
-
-The notebook explores differences in listed book prices and ratings. Any observed relationship is descriptive and should not be interpreted as evidence that ratings cause higher prices.
-
-## Data Source
-
-[Books to Scrape](https://books.toscrape.com/) is an educational website designed for scraping practice.
 
 ## Author
 
-Jehosaphat Brobbey Impiani  
-[GitHub](https://github.com/Slimjoey56)
+**Jehosaphat Brobbey Impiani**
+[GitHub](https://github.com/Slimjoey56) · [LinkedIn](https://www.linkedin.com/in/jehosaphat-brobbey-impiani-9797b8252/)
