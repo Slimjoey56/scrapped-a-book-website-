@@ -13,7 +13,7 @@
 
 ## The full version
 
-This prototype grew into **[Books to Scrape](https://github.com/Slimjoey56/Completed-Codveda-Task-1---Web-Scraping)**, which scrapes all 50 pages (1,000 books), adds a cleaning step and an exploratory analysis, and has a tested command-line pipeline.
+This prototype grew into **[Books to Scrape](https://github.com/Slimjoey56/codveda-books-web-scraping)**, which scrapes all 50 pages (1,000 books), adds a cleaning step and an exploratory analysis, and has a tested command-line pipeline.
 
 ## Run it
 
